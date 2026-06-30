@@ -1,0 +1,8 @@
+{
+  "name": "chain-of-verification",
+  "owner": { "name": "Gabriel Zavelinski" },
+  "metadata": { "description": "Marketplace hosting the chain-of-verification plugin." },
+  "plugins": [
+    { "name": "chain-of-verification", "description": "Draft an answer, generate independent verification questions about its claims, answer them, and revise: a self-verification loop (CoVe) that reduces hallucination.", "version": "0.1.0", "author": { "name": "Gabriel Zavelinski" }, "source": "./", "category": "productivity", "homepage": "https://github.com/Zavelinski/chain-of-verification" }
+  ]
+}

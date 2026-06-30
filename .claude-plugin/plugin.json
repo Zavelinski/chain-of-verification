@@ -1,0 +1,10 @@
+{
+  "name": "chain-of-verification",
+  "version": "0.1.0",
+  "description": "Draft an answer, generate independent verification questions about its claims, answer them, and revise: a self-verification loop (CoVe) that reduces hallucination.",
+  "author": { "name": "Gabriel Zavelinski" },
+  "homepage": "https://github.com/Zavelinski/chain-of-verification",
+  "repository": "https://github.com/Zavelinski/chain-of-verification",
+  "license": "MIT",
+  "keywords": ["claude-code","claude-code-skill","claude-code-plugin","claude","anthropic","ai-agents","chain-of-verification","hallucination","verification","skill"]
+}
